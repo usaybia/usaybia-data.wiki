@@ -6,4 +6,5 @@ Arabic Edition
 4. Import into Recogito
 5. Tag people, places, and occupational/relational/affiliational descriptors
 6. Download to Recogito branch
-7. Merge Recogito branch into master
+7. Transform data, convert URIs, etc.
+8. Merge Recogito branch into master
