@@ -17,5 +17,8 @@ At present, we use [Transkribus](http://transkribus.eu/) to do page-by-page tran
 2. Perform automatic line recognition in Transkribus.
 3. Transcribe the text line-by-line and page-by-page. Note: Rather than transcribing the text from scratch, we are currently reconciling the transcription found at [http://shamela.ws/browse.php/book-6687](http://shamela.ws/browse.php/book-6687) to Müller's edition. Another possible transcription source is [https://ar.wikisource.org/wiki/%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7%D8%A1_%D9%81%D9%8A_%D8%B7%D8%A8%D9%82%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1](https://ar.wikisource.org/wiki/%D8%B9%D9%8A%D9%88%D9%86_%D8%A7%D9%84%D8%A3%D9%86%D8%A8%D8%A7%D8%A1_%D9%81%D9%8A_%D8%B7%D8%A8%D9%82%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D8%B7%D8%A8%D8%A7%D8%A1).
 ## Exporting Transcription Data
+![Menu > Document > Export Document ...](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-export-1.png)
+
+![Export Document Options](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-export-2.png)
 ## Converting Transcription Data
 # Resulting Data
