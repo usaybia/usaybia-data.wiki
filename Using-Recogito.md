@@ -11,9 +11,9 @@ The next pass/tagging level includes the following (which can optionally be done
 * tagging works with URIs
 * tagging "relational-descriptor", "occupational-descriptor", and "affiliational-descriptor"
 
-To first identify the usaybia.net URI of a person who hasn't previously been tagged, check the PDF at https://github.com/usaybia/usaybia-data/blob/master/data/texts/pdf/IU-mueller-1884-indices-numbered.pdf. 
+To first identify the usaybia.net URI of a person who hasn't previously been tagged, check the PDF at https://github.com/usaybia/usaybia-data/blob/index-uris/data/texts/pdf/IU-mueller-1884-indices-numbered.pdf. 
 
-Then find this URI in the spreadsheet https://github.com/usaybia/usaybia-data/blob/master/data/index-ids.xlsx (or at the same location in the relevant branch). 
+Then find this URI in the spreadsheet https://github.com/usaybia/usaybia-data/blob/index-uris/data/index-ids.xlsx (or at the same location in the relevant branch). 
 
 Add URIs or stable links to identifiers or resources for the person in the additional columns of the spreadsheet. **Always** search for the following
 * [Onomasticon Arabicum](http://onomasticon.irht.cnrs.fr/) (OA) -- Often you may want to do an advanced search (see https://onomasticon.irht.cnrs.fr/bundles/irhtoafront/pdf/advanced_search_elements.pdf). Click "Go to this person" and copy the link from the address bar. There might be multiple entries for the same person -- copy each of them into a different column (but make sure they are actually the same person).
