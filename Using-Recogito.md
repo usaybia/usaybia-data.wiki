@@ -1,10 +1,11 @@
-# Step 1
+# Arabic 
+## Step 1
 The first pass/tagging level should include the following:
 * persons - Click "Person" then "OK" and apply to all other occurences. (We will check the accuracy of the automatically tagged people in a later step.) Do not add tags/links yet.
 * places - Click "Place" then "OK" and apply to all other occurences. (We will check the accuracy of the automatically tagged places in a later step.) Do not add tags/links yet or confirm automatic matches.
 * works - Select the title of the work or reference to it and add the tag "work", then press "OK" and apply to all other occurences. 
 Example: القانون لابن سينا‫‫
-# Step 2
+## Step 2
 The next pass/tagging level includes the following (which can optionally be done during Step 1):
 * tagging persons with URIs
 * confirming place matches and/or tagging places with URIs
@@ -27,3 +28,8 @@ In certain situations you should also search the following sites:
 * [Encyclopaedia Iranica](http://www.iranicaonline.org) -- if the person is related to the area of Persia or is an especially important figure. Note the transliteration system here http://www.iranicaonline.org/pages/guidelines. 
 * [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) -- if the person is a moderately well-known philosopher or an ancient Greek author.
 * [Syriaca.org Persons](http://syriaca.org/persons) -- if the person seems to be connected to Christian communities or is a Syriac or Greek author.
+
+# English
+## Step 1
+Tag names as "persons" as with Arabic Step 1 above. 
+## Step 2
