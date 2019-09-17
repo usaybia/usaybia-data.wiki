@@ -30,6 +30,11 @@ In certain situations you should also search the following sites:
 * [Syriaca.org Persons](http://syriaca.org/persons) -- if the person seems to be connected to Christian communities or is a Syriac or Greek author.
 
 # English
+Open the corresponding Arabic and English documents in Transkribus in side-by-side browser windows and go through the steps below name-by-name.
 ## Step 1
-Tag names as "persons" as with Arabic Step 1 above. 
+Tag each name as a "person" as with [Arabic Step 1](https://github.com/usaybia/usaybia-data/wiki/Using-Recogito#step-1) above. If the name occurs more than once, Recogito will ask if you want to tag other occurences. If the name you tag can only be a name and not a word, it is fine to confirm these auto-suggested matches. 
 ## Step 2
+Tag the person in the English document using the usaybia.net URI tagged for the person in the Arabic document. (This is the tag beginning with https://usaybia.net/person/.) If Recogito does not allow you to select the text in the tag, you will need to write the number manually. The other tags do not need to be copied, as these will be matched automatically. 
+Alternatively, instead of copying the URI from the Recogito tag, you can find the person in [this spreadsheet](https://github.com/usaybia/usaybia-data/blob/index-uris/data/index-ids.xlsx) and copy the URI from there.
+In this step, do **not** accept the auto-suggested matches unless you are sure that this name is specific enough to only refer to one person.
+![Copy the usaybia.net URI from the Arabic person name to the English person name](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/recogito-copy-uri.png)
