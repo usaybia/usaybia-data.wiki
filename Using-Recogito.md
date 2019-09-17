@@ -10,3 +10,20 @@ The next pass/tagging level includes the following (which can optionally be done
 * confirming place matches and/or tagging places with URIs
 * tagging works with URIs
 * tagging "relational-descriptor", "occupational-descriptor", and "affiliational-descriptor"
+
+To first identify the usaybia.net URI of a person who hasn't previously been tagged, check the PDF at https://github.com/usaybia/usaybia-data/blob/index-uris/data/texts/pdf/IU-mueller-1884-indices-numbered.pdf. 
+
+Then find this URI in the spreadsheet https://github.com/usaybia/usaybia-data/blob/index-uris/data/index-ids.xlsx (or at the same location in the relevant branch). 
+
+Add URIs or stable links to identifiers or resources for the person in the additional columns of the spreadsheet. **Always** search for the following
+* [Onomasticon Arabicum](http://onomasticon.irht.cnrs.fr/) (OA) -- Often you may want to do an advanced search (see https://onomasticon.irht.cnrs.fr/bundles/irhtoafront/pdf/advanced_search_elements.pdf). Click "Go to this person" and copy the link from the address bar. There might be multiple entries for the same person -- copy each of them into a different column (but make sure they are actually the same person).
+* Wikipedia -- link to an article about the person in any language.
+* [Viaf.org](http://viaf.org) -- Search in Arabic or in Latin script. You might need to try a few different transcriptions. Copy the "Permalink" listed on the page.
+* [Encyclopaedia of Islam](https://referenceworks-brillonline-com.emedien.ub.uni-muenchen.de/cluster/Encyclopaedia%20of%20Islam) -- Find the article in the latest edition of the encyclopedia and copy the link from the "Cite this page" box at the bottom. The spreadsheet will automatically remove the proxy (emdedien.ub.uni-muenchen.de). Note that different editions of the encyclopedia use different transliteration systems.
+
+Mark XXX in any column where you have searched for a resource but not found anything. If you are unsure whether a link is correct, add it anyway but put a comment in the Comments column.
+
+In certain situations you should also search the following sites: 
+* [Encyclopaedia Iranica](http://www.iranicaonline.org) -- if the person is related to the area of Persia or is an especially important figure. Note the transliteration system here http://www.iranicaonline.org/pages/guidelines. 
+* [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) -- if the person is a moderately well-known philosopher or an ancient Greek author.
+* [Syriaca.org Persons](http://syriaca.org/persons) -- if the person seems to be connected to Christian communities or is a Syriac or Greek author.
