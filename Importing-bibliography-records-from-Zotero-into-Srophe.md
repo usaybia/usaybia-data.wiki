@@ -1,0 +1,15 @@
+# Overview
+ - Bibliography is entered and edited in Zotero.
+ - Bibliography entries have to be imported into Zotero by running the [zotero2bibl Biblia Arabica version](https://github.com/biblia-arabica/zotero2bibl) or [zotero2bibl Usaybia.net version](https://github.com/usaybia/zotero2bibl) app in eXist. 
+ - Running zotero2bibl can crash the eXist server (at least prior to eXist 5.0). Therefore, run the app in a local installation and update the files on Github.
+
+# Install eXist locally
+Download from http://exist-db.org/exist/apps/homepage/index.html. Or install using Docker.
+
+# Clone (or sync) the data repository in Github
+Create a Github account and [download Github Desktop](https://desktop.github.com/) if you haven't already. Clone the data repository to your computer using Github Desktop. [Usaybia.net data](https://github.com/usaybia/usaybia-data) [Biblia Arabica data](https://github.com/biblia-arabica/biblia-arabica-data). Request edit access to the repository from one of the administrators if you don't already have it. 
+
+# Install the zotero2bibl app
+Download the latest build of the zotero2bibl app from the [Biblia Arabica](https://github.com/biblia-arabica/zotero2bibl) or [Usaybia.net](https://github.com/usaybia/zotero2bibl) zotero2bibl repository. This will be a file ending in .xar. 
+Open eXist 
+... to be continued
