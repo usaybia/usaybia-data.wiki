@@ -15,5 +15,5 @@ Download the latest build of the zotero2bibl app from the [Biblia Arabica](https
 Run eXist, go to the dashboard (this is usually at http://localhost:8080/exist/apps/dashboard/index.html), and log in as "admin". Open the package manager and drag the .xar file you downloaded into it to install the zotero2bibl app.
 
 # Convert Zotero Entries using zotero2bibl app
-With eXist running on your computer, open the main page of the zotero2bibl app (https://localhost:8080/exist/apps/zotero2bibl/index.html). 
+With eXist running on your computer, open the main page of the zotero2bibl app (http://localhost:8080/exist/apps/zotero2bibl/index.html). 
 
