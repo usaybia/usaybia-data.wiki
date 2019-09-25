@@ -3,6 +3,8 @@
  - Bibliography entries have to be imported into Zotero by running the [zotero2bibl Biblia Arabica version](https://github.com/biblia-arabica/zotero2bibl) or [zotero2bibl Usaybia.net version](https://github.com/usaybia/zotero2bibl) app in eXist. 
  - Running zotero2bibl can crash the eXist server (at least prior to eXist 5.0). Therefore, run the app in a local installation and update the files on Github.
 
+![Diagram of pathways for updating from Zotero](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/zotero-update-diagram.png)
+
 # Stuff to install if you're doing this the first time
 You can [skip this step](#after-installing-the-above) if you've already installed the items below. 
 
