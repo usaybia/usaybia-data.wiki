@@ -27,6 +27,33 @@ Run eXist, go to the dashboard (this is usually at http://localhost:8080/exist/a
 ## Convert Zotero Entries using zotero2bibl app
 With eXist running on your computer, open the main page of the zotero2bibl app (http://localhost:8080/exist/apps/zotero2bibl/index.html). 
 
+If the app is using the correct configuration file, you should see something like this. 
+
+![Update screen for zotero2bibl app](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/zotero2bibl-update.png)
+
+The "Group ID" should match the numbers you see when you go to the Zotero group online. The part after "/collection/" should match the folder (collection) key if you are only grabbing records from a particular folder. For example,
+
+`https://www.zotero.org/groups/`**`GROUP`**`/biblia_arabica/items/collectionKey/`**`COLLECTION`**
+
+`https://www.zotero.org/groups/`**`538215`**`/biblia_arabica/items/collectionKey/`**`ZW2MKCYV`**
+
+If this is not correct on the zotero2bibl screen, then the configuration file needs to be changed. Please contact @nathangibson or @wsalesky.
+
+If it is correct, click "Update." This may take a couple minutes, then it will tell you which records have been processed. Click "Next" and repeat until you get the message "Done." 
+
+## Export the new records
+Now you need to get the updated records out of eXist. One way is to go use the backup feature. Go back to the [eXist dashboard](http://localhost:8080/exist/apps/dashboard/admin#) and click "backup." (You must be logged in as admin.) Select "zip" > "Trigger backup" and click the arrow to download it once it completes. Unzip the file on your computer and find the folder under db/apps containing the new records. Select all the records and copy them.
+
+Now find the folder where your Github repository is stored and navigate to data/bibl/tei. Paste the files here, overwriting any existing ones. 
+
+Alternatively, if you installed the data repository as an "app" in eXist, you can open exide from the dashboard, open one of the new files and select Application > Synchronize. Then select the folder of your Github repository. 
+
+## Sync new files to Github
+In Github, you should now see the changes you've made to the bibliography records. These need to be uploaded to the Github server. Click on some of the changed files to see whether the changes are the ones you expected. Especially check any deleted files (with red dots) to make sure they should be deleted. If everything looks correct, enter a commit message (e.g., "updating from Zotero") and press commit. Then press the "Push" button to upload your changes. 
+
+If you're uncertain whether your changes are correct, it is best to create a new branch (Branch > New branch) and commit to that instead of to the master branch. Then you can do a "Pull request" to have someone else check your changes before merging them into the master branch.
+
+## Updating the Server
 ...
 Back up before & after
 
