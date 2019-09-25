@@ -18,5 +18,6 @@ Run eXist, go to the dashboard (this is usually at http://localhost:8080/exist/a
 With eXist running on your computer, open the main page of the zotero2bibl app (http://localhost:8080/exist/apps/zotero2bibl/index.html). 
 
 ...
+Back up before & after
 
 
