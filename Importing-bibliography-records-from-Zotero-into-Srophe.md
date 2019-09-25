@@ -7,7 +7,12 @@
 You can [skip this step](#after-installing-the-above) if you've already installed the items below. 
 
 ## Install eXist locally
-Download from http://exist-db.org/exist/apps/homepage/index.html. Or install using Docker.
+Download from http://exist-db.org/exist/apps/homepage/index.html. If you do not already have Java Runtime Environment installed, you will need to first download it here https://java.com/de/download/ and install it. 
+
+If you use Docker, you can install eXist with the command 
+```
+docker run -it -d -p 8080:8080 -p 8443:8443 --name exist --restart unless-stopped existdb/existdb:release
+```
 
 ## Clone the data repository in Github
 Create a Github account and [download Github Desktop](https://desktop.github.com/) if you haven't already. Clone the data repository to your computer using Github Desktop. [Usaybia.net data](https://github.com/usaybia/usaybia-data) [Biblia Arabica data](https://github.com/biblia-arabica/biblia-arabica-data). Request edit access to the repository from one of the administrators if you don't already have it. 
@@ -54,7 +59,10 @@ In Github, you should now see the changes you've made to the bibliography record
 If you're uncertain whether your changes are correct, it is best to create a new branch (Branch > New branch) and commit to that instead of to the master branch. Then you can do a "Pull request" to have someone else check your changes before merging them into the master branch.
 
 ## Updating the Server
-...
-Back up before & after
+If you've changed less than 50 records, Github *might* automatically update the website (usaybia.net or biblia-arabica.com). 
+
+Otherwise, the new files will also need to be loaded into the live eXist server running the website. Ask an administrator to do this. 
+
+If you are an administrator, increment the version number in expath-pkg.xml and package the latest version of the data using ant. Then log into the server as admin. (Due to a current bug, you must be logged in as 'admin' to upload the new files, not another account with admin privileges.) Back up the database and download the backup. Then install the package you just built using the package manager. Check the website to make sure the new and updated records are functioning correctly. If so, back up the database once more. 
 
 
