@@ -32,7 +32,7 @@ Download the latest build of the zotero2bibl app from the [Biblia Arabica](https
 Run eXist, go to the dashboard (this is usually at https://localhost:8443/exist/apps/dashboard/index.html - you will have to bypass the security warning), and log in as "admin". Open the package manager and drag the .xar file you downloaded into the dropzone to install the zotero2bibl app.
 
 ## Convert Zotero Entries using zotero2bibl app
-With eXist running on your computer, open the main page of the zotero2bibl app (https://localhost:8443/exist/apps/zotero2bibl/index.html - you will have to bypass the security warning). 
+With eXist running on your computer, open the main page of the zotero2bibl app (https://localhost:8443/exist/apps/zotero2bibl/index.html - you will have to bypass the security warning. Note: These instructions use the https version with the port 8443 because on some systems the conversion does not work with http on port 8080). 
 
 If the app is using the correct configuration file, you should see something like this. 
 
