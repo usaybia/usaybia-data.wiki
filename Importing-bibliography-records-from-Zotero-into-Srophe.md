@@ -29,10 +29,10 @@ Even if you've already installed the zotero2bibl app, you'll need to make sure y
 
 Download the latest build of the zotero2bibl app from the [Biblia Arabica](https://github.com/biblia-arabica/zotero2bibl) or [Usaybia.net](https://github.com/usaybia/zotero2bibl) zotero2bibl repository. This will be a file ending in .xar. 
 
-Run eXist, go to the dashboard (this is usually at http://localhost:8080/exist/apps/dashboard/index.html), and log in as "admin". Open the package manager and drag the .xar file you downloaded into the dropzone to install the zotero2bibl app.
+Run eXist, go to the dashboard (this is usually at https://localhost:8443/exist/apps/dashboard/index.html - you will have to bypass the security warning), and log in as "admin". Open the package manager and drag the .xar file you downloaded into the dropzone to install the zotero2bibl app.
 
 ## Convert Zotero Entries using zotero2bibl app
-With eXist running on your computer, open the main page of the zotero2bibl app (http://localhost:8080/exist/apps/zotero2bibl/index.html). 
+With eXist running on your computer, open the main page of the zotero2bibl app (https://localhost:8443/exist/apps/zotero2bibl/index.html - you will have to bypass the security warning). 
 
 If the app is using the correct configuration file, you should see something like this. 
 
@@ -49,7 +49,7 @@ If this is not correct on the zotero2bibl screen, then the configuration file ne
 If it is correct, click "Update." This may take a couple minutes, then it will tell you which records have been processed. Click "Next" and repeat until you get the message "Done." 
 
 ## Export the new records
-Now you need to get the updated records out of eXist. One way is to go use the backup feature. Go back to the [eXist dashboard](http://localhost:8080/exist/apps/dashboard/admin#) and click "backup." (You must be logged in as admin.) Select "zip" > "Trigger backup" and click the arrow to download it once it completes. Unzip the file on your computer and find the folder under db/apps containing the new records. Select all the records and copy them.
+Now you need to get the updated records out of eXist. One way is to go use the backup feature. Go back to the [eXist dashboard](https://localhost:8443/exist/apps/dashboard/admin#) and click "backup." (You must be logged in as admin.) Select "zip" > "Trigger backup" and click the arrow to download it once it completes. Unzip the file on your computer and find the folder under db/apps containing the new records. Select all the records and copy them.
 
 Now find the folder where your Github repository is stored and navigate to data/bibl/tei. Paste the files here, overwriting any existing ones. 
 
