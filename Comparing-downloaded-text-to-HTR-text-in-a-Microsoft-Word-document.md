@@ -1,5 +1,5 @@
 # Introduction
-You should be starting with a Microsoft Word document in which the downloaded text is compared to the text produced in Transkribus by HTR (Handwritten Text Recognition). The "changes" are the differences between the downloaded text and the Transkribus text. 
+You should be starting with a Microsoft Word document in which the downloaded text is compared to the text produced in Transkribus by HTR (Handwritten Text Recognition). The "changes" are the differences between the downloaded text and the Transkribus text. (If you need to produce this document, see [Creating a Microsoft Word document to compare downloaded transcription with HTR text](https://github.com/usaybia/usaybia-data/wiki/Creating-a-Microsoft-Word-document-to-compare-downloaded-transcription-with-HTR-text).)
 
 # 1. Show formatting
 If you do not see blue paragraph marks (¶) for line breaks and dots for spaces, click the ¶ icon in  in the Start or General tab of Word to "Show formatting characters." 
