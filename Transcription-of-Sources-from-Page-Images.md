@@ -54,7 +54,8 @@ Mueller's text has two kinds of headers to mark the beginning of each entry abou
 ![Assign header](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-structure-header.png)
 ![Split text region](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-split-region.png)
 
-The main text (inside the black box) should also be split into different text regions to correspond to the headers in the margin, so that there is one text region of main text for each header in the margin. 
+The main text (inside the black box) should also be split into different text regions using the H Scissors tool to correspond to the headers in the margin, so that there is one text region of main text for each header in the margin. 
+![Split body text by header](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-split-body-text-by-header.png)
 
 ### 4. Correct text order
 After assigning all the structure types on the page, you may have to reorder some of them (especially headers and poetic meter keys). Transkribus assumes a left-to-right reading order, therefore it puts any lines on the left before lines on the right. This is a problem for transcription.
@@ -64,6 +65,7 @@ Go to the "Layout" tab in the left sidebar. Here you will see the order of the l
 ![Reorder header/paragraph](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-line-order-paragraph.png)
 
 Any text regions that are headers in the margin should be dragged above the text region with the main text corresponding to that header.
+![Correct header/body text order](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-correct-header-text-order.png)
 
 ## Exporting Transcription Data
 ![Menu > Document > Export Document ...](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-export-1.png)
