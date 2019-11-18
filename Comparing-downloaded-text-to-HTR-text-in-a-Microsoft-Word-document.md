@@ -3,12 +3,15 @@ You should be starting with a Microsoft Word document in which the downloaded te
 
 # 1. Show formatting
 If you do not see blue paragraph marks (¶) for line breaks and dots for spaces, click the ¶ icon in  in the Start or General tab of Word to "Show formatting characters." 
+![Show formatting characters in Word](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/word-show-formatting-characters.png)
 
 # 2. Compare changes
 In the Review/Überprüfen tab, click the Compare/Prüfen button. This will show all the changes in the left sidebar. (It is difficult to keep track of all the changes without this.) Each difference between the documents is shown as **two** changes, something deleted and something inserted.
+![Compare transcriptions in Word](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/word-transkribus-compare-transcriptions.png)
 
 # 3. Open Transkribus
 Open your document in Transkribus and arrange it so you can see the page image at the same time as your Word document. You can hide the transcription window and the left toolbar to make it more compact. Or if you don't have enough space on your screen to see both, you can print the relevant pages of the PDF from here https://github.com/usaybia/usaybia-data/tree/master/data/texts/pdf. 
+![Hide panels in Transkribus](https://raw.githubusercontent.com/wiki/usaybia/usaybia-data/resources/images/transkribus-hide-panels.png)
 
 # 4. Accept/reject changes
 For each change in the left sidebar, compare it to the Transkribus image to determine which version is correct. (It should appear on the same line in Word and Transkribus.) 
