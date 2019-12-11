@@ -18,7 +18,7 @@ Use find/replace on a few words to find the corresponding section of the downloa
 
 # 6. Format the downloaded text
 For the Shamela transcription of Ibn Abī Uṣaybiʿa, 
-* Format poetic lines by finding regex `\((.*?)\n(.*?)\)` and replacing with `\u0020\*\u0020`. (The unicode of the spaces has to be specified in Oxygen, since if you insert regular spaces it will add unwanted directional control characters.)
+* Format poetic lines by finding regex `\((.*?)\n(.*?)\)` and replacing with `\1\u0020\*\u0020\2`. (The unicode of the spaces has to be specified in Oxygen, since if you insert regular spaces it will add unwanted directional control characters.)
 * Remove diacritic dots on the final ya (ي) by finding regex `ي([\s\n])` and replacing with `ى\1`.
 
 # 7. Load into the MS Word document compare feature
