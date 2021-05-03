@@ -3,6 +3,7 @@
 * This file containing URIs of the persons who, according to the LHOM index, should appear in each section: https://github.com/usaybia/usaybia-data/blob/master/data/texts/tei/lhom-person-list.xml
 * [Visual Studio Code](https://code.visualstudio.com/) installed on your computer.
 * The Usaybia.net plugin (foked from TEI Publisher) for tagging people and places. **Important: Please uninstall the general (marketplace) TEI Publisher plugin before installing this.** Download it by clicking on https://github.com/usaybia/tei-publisher-vscode/raw/master/tei-publisher-vscode-1.0.0.vsix (or go [here](https://github.com/usaybia/tei-publisher-vscode/blob/master/tei-publisher-vscode-1.0.0.vsix) if that doesn't work). Then in VS Code, click the Extensions button > ... > Install from VSIX and select the file you downloaded. (See screenshot.) You may have to reload VS Code before it will be active.
+<img width="903" alt="Screen Shot 2021-02-22 at 10 53 20 AM" src="https://user-images.githubusercontent.com/3083452/108692550-0a1aab80-74fd-11eb-9384-047b2259ae2e.png">
 
 # What is tagging? 
 The idea is to link the names of persons and places to the URIs identifying them, by surrounding them with XML elements, such as `<persName ref="https://usaybia.net/person/578">الأشعث بن قيس بن معدي كرب </persName>`
@@ -27,3 +28,4 @@ In Visual Studio Code, the right-to-left/bi-directional issues can be challengin
 1. Try selecting the text using the mouse or the arrow keys. If this doesn't work, you can put the text you want to tag on a separate line by pressing enter before and after the text. Then select the whole line. 
 2. Press CMD-Shift-E (Mac) or CTRL-Shift-E (Windows) to search Usaybia.net for the person or place. If there is a correct match, click the "+" button. 
 3. If there is no match, find the URI in the spreadsheet or enter the new URI, then add the start and end tags with the URI manually. It may help to add extra blank lines before and after the text for inserting the tag. See https://github.com/usaybia/usaybia-data/issues/37#issuecomment-732196485. 
+<img width="903" alt="Screen Shot 2021-02-22 at 10 55 05 AM" src="https://user-images.githubusercontent.com/3083452/108692566-0edf5f80-74fd-11eb-93c7-77e3ab834a91.png">
