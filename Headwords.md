@@ -21,3 +21,7 @@ When a person is well-known by a particular part of the name, this should be giv
 ## Parentheses
 
 Parentheses should not typically be used in headwords. (Where these come from the LHOM index, the name in parentheses should be given as an alternate name.) An exception is made when a Latinized form is well known, to help with searches. The Latinized form should be provided in parentheses after the transliterated form (e.g., "Ibn Rushd (Averroes)").
+
+## Question marks
+
+To the extent possible, question marks should be eliminated from headwords. Question marks enclosed by parentheses ("(?)") are allowed for alternate names when it cannot be determined whether the name or its spelling is correct. Only if the most basic form of the name is in question should a question mark (in parentheses) appear in the headword. This should also be reflected in the Arabic headword.
