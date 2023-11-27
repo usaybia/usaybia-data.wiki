@@ -14,6 +14,8 @@ Arabic headwords are not fully vocalized. Vowel diacritics are provided only whe
 
 Titles can be included in the headword if they are part of how the person is typically known (e.g., "Isḥāq al-Ṭabīb"). These should not be translated into English (_not_ "Isḥāq the doctor"), but any information from the title (e.g., "doctor," "caliph," "patriarch") should be included in the Identity section.
 
+"Bin" and "Ibn" in Arabic names should always be written as "ibn" in the English headword (not as "bin" or "b.").
+
 ## Commas
 
 When a person is well-known by a particular part of the name, this should be given first, separated by a comma. E.g., "al-Kindī, Yaʿqūb ibn Isḥaq." A parallel form should be used for the Arabic headword, but the Arabic name in its typical order should be provided as an alternate  name.
