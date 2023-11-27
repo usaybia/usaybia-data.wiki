@@ -27,3 +27,7 @@ Parentheses should not typically be used in headwords. (Where these come from th
 ## Question marks
 
 To the extent possible, question marks should be eliminated from headwords. Question marks enclosed by parentheses ("(?)") are allowed for alternate names when it cannot be determined whether the name or its spelling is correct. Only if the most basic form of the name is in question should a question mark (in parentheses) appear in the headword. This should also be reflected in the Arabic headword.
+
+## "See", "or", "/"
+
+These are the remains of the index conversion process and should _not_ be included in headwords. They indicate alternate forms. For "see", use the form after "see" as the headword. For "or" or "/", use the first form as the headword.
