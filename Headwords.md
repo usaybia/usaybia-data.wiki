@@ -16,6 +16,18 @@ Titles can be included in the headword if they are part of how the person is typ
 
 "Bin" and "Ibn" in Arabic names should always be written as "ibn" in the English headword (not as "bin" or "b.").
 
+### Greek Names
+
+If the name is for an ancient Greek person (thus the Arabic name is secondary), the English headword should reflect the typical English form (e.g., "Ptolemy"). An alternative form should be given that is the transliteration of the Arabic. The vocalization can often be found at <https://ismi.mpiwg-berlin.mpg.de>. 
+
+### Titles and other elements not attested in Arabic
+
+Any name elements that are missing from the Arabic and cannot be found attested or likely reconstructed should be left out of the Arabic headword.
+
+### Numbers in name titles (kings, etc.)
+
+Numerals such as I, II, III should have their Arabic equivalents spelled out as words (e.g., الثاني for II).
+
 ## Commas
 
 When a person is well-known by a particular part of the name, this should be given first, separated by a comma. E.g., "al-Kindī, Yaʿqūb ibn Isḥaq." A parallel form should be used for the Arabic headword, but the Arabic name in its typical order should be provided as an alternate  name.
