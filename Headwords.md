@@ -18,7 +18,7 @@ Titles can be included in the headword if they are part of how the person is typ
 
 ### Greek Names
 
-If the name is for an ancient Greek person (thus the Arabic name is secondary), the English headword should reflect the typical English form (e.g., "Ptolemy"). An alternative form should be given that is the transliteration of the Arabic. The vocalization can often be found at <https://ismi.mpiwg-berlin.mpg.de>. 
+If the name is for an ancient Greek person (thus the Arabic name is secondary), the English headword should reflect the typical English form (e.g., "Ptolemy"). An alternative form should be given that is the transliteration of the Arabic. The vocalization can often be found at <https://ismi.mpiwg-berlin.mpg.de>. If it is not found either in the text of Ibn Abi Usaybia or at ISMI, leave the Arabic headword blank.
 
 ### Titles and other elements not attested in Arabic
 
