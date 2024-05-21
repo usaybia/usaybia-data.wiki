@@ -43,3 +43,13 @@ To the extent possible, question marks should be eliminated from headwords. Ques
 ## "See", "or", "/"
 
 These are the remains of the index conversion process and should _not_ be included in headwords. They indicate alternate forms. For "see", use the form after "see" as the headword. For "or" or "/", use the first form as the headword.
+
+## Name simplification
+To simplify long head words, consult reputable sources such as the International Astronomical Union (IAU) and the Encyclopedia of Islam to research the frequent name components. Identify the elements that commonly appear in these sources.
+Retain the essential parts of the name, including the kunya (which often starts with "Abu" for "father of" or "Umm" for "mother of"), the primary given name, and the name indicating the first generation, usually the father's name or the first significant ancestor in the lineage. Remove all parts of the name that indicate subsequent generations beyond the first one, as well as any additional titles, honorifics, or repetitive elements that are not part of the primary kunya, given name, or first-generation name.
+
+## Latinized Versions of Arabic Names
+Insert Latinized names in the column "Latinized Name from LHOM." For well-known figures, verify and decide on a case-by-case basis.
+
+## Reconstructing Omitted Name Parts
+If you need to reconstruct a name in any way, remove the LHOM Name (at the very beginning) and set it as an "Alternate Name." Enter the reconstruction in the column "Reconstructed English headword (LHOM-Style)," and place the questionable name part in parentheses.
