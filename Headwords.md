@@ -51,5 +51,5 @@ Retain the essential parts of the name, including the kunya (which often starts 
 ## Latinized Versions of Arabic Names
 Insert Latinized names in the column "Latinized Name from LHOM." For well-known figures, verify and decide on a case-by-case basis.
 
-## Reconstructing Omitted Name Parts
+## Reconstructing omitted Name Parts
 If you need to reconstruct a name in any way, remove the LHOM Name (at the very beginning) and set it as an "Alternate Name." Enter the reconstruction in the column "Reconstructed English headword (LHOM-Style)," and place the questionable name part in parentheses.
