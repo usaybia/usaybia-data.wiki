@@ -59,4 +59,4 @@ If you need to reconstruct a name in any way, remove the LHOM Name (at the very 
 
 ## Conjectural reconstruction
 
-If the Arabic version of a name in a different language is given and if its short vowels are ambiguous, a conjectural reconstruction should be added. It can go in the column "Conjectural reconstruction of English headword (LHOM-Style)"
+If the Arabic version of a name in a different language is given and if its short vowels are ambiguous, a conjectural reconstruction should be added. It can go in the column "Conjectural reconstruction of English headword (LHOM-Style)".
