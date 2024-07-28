@@ -55,4 +55,4 @@ Insert Latinized names in the column "Latinized Name from LHOM." For well-known 
 If you need to reconstruct a name in any way, remove the LHOM Name (at the very beginning) and set it as an "Alternate Name." Enter the reconstruction in the column "Reconstructed English headword (LHOM-Style)," and place the questionable name part in parentheses.
 
 ## Capitalization
-Specific elements within names are formatted using lowercase letters. For instance, the particles "bi" and "bi-amr Allah" are consistently written in small case.
+Specific elements within names are formatted using lowercase letters. For instance, the particles "bi", " bi-Allāh" and "bi-amr Allāh" are consistently written in small case.
