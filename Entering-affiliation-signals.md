@@ -40,7 +40,7 @@ Some occupations imply but do not confirm affiliation (e.g., kalam philosopher),
 
 
 # **Other Signal Types**
-* Other description: Includes explicit statements of religious identity or conversion. Use the label "other description" and document conversion dates or circumstances under Affiliation Date. It should be also selected, if any further information gives plausible reason to suspect a certain affiliation (e.g. the ideological content of a cited poem).
+* Other description: Includes explicit statements of religious identity or conversion. Conversions dates or circumstances can be documented in the column "Affiliation Date". It should be also selected, if any further information gives plausible reason to suspect a certain affiliation (e.g. the ideological content of a cited poem).
 * Other relationship: Used when a family connection is mentioned but the exact nature (parent, descendant, sibling) is unclear.
 
 
