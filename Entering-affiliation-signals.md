@@ -1,6 +1,6 @@
 [This article](https://doi.org/10.1553/medievalworlds_no18_2023s246) provides insight into the challenges of identifying religious affiliation in a medieval Arabic biographical text. It also offers guidance on useful questions and categorization methods.
 In the affiliation chart, the following elements should be recorded:
-	• Type of affiliation signal
+        • Type of affiliation signal
 	• Signal strength (high, medium, or low)
 	• Helpful information
 	• Affiliation: Choose Muslim, Christian, or Jewish. If no relevant information is available, mark as undesignated.
