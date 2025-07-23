@@ -34,8 +34,8 @@ Certain given names are typically exclusive to a religious context. If such a na
 ## _5. Occupation_
 Professions tied exclusively to a religion provide a high-strength signal of affiliation.
 Examples:
-	• Caliph, Islamic law scholar, Hadith transmitter → Muslim
-	• Catholicos → Christian
+* Caliph, Islamic law scholar, Hadith transmitter → Muslim
+* Catholicos → Christian
 Some occupations imply but do not confirm affiliation (e.g., kalam philosopher), which may be considered a medium-strength signal unless further details are provided.
 
 
