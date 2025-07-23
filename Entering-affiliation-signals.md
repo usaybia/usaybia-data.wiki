@@ -2,7 +2,7 @@
 In the affiliation chart, the following elements should be recorded:
 * Type of affiliation signal
 * Signal strength (high, medium, or low)
-* Helpful information
+* Affiliation description
 * Affiliation: Choose Muslim, Christian, or Jewish. If no relevant information is available, mark as undesignated.
 
 # **Key Types of Affiliation Signals**
