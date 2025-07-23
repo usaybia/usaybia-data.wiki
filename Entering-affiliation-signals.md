@@ -39,7 +39,7 @@ Examples:
 Some occupations imply but do not confirm affiliation (e.g., kalam philosopher), which may be considered a medium-strength signal unless further details are provided.
 
 
-#**Other Signal Types**
+# **Other Signal Types**
 * Direct description: Includes explicit statements of religious identity or conversion. Use the label "other description" and document conversion dates or circumstances under Affiliation Date.
 * Other relationship: Used when a family connection is mentioned but the exact nature (parent, descendant, sibling) is unclear.
 
