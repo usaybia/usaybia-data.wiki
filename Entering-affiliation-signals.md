@@ -50,9 +50,8 @@ Some occupations imply but do not confirm affiliation (e.g., kalam philosopher),
 
 
 # **Sources**
-* If the information is directly from the IAU text, select IAU in the source column.
-* If from a translator’s note, specify the note in the format: X.Xn.
-* If from an external source (e.g., Encyclopedia of Islam, Wikipedia), provide a link and note the source type as external.
-* If a person’s affiliation is already clearly stated, no further research is required. In this case, mark the source as "IAU-text or note".
+* If the information is directly from the IAU text, select IAU in the column "Affiliation source type" and provide the relevant chapter(s) in the format "X.X" in the column "Source IAU".
+* If from a translator’s note or an external source (e.g., Encyclopedia of Islam, Wikipedia), specify the note in the format "X.Xn" or provide the according link in the column "Source (external)".
+* If a person’s affiliation is already clearly stated, no further research is required. In this case, mark the source type as "IAU-text or note" and provide the potential sources in the "Source IAU" column. 
 
 If external sources offer new or alternative information, a separate affiliation signal should be documented accordingly.
