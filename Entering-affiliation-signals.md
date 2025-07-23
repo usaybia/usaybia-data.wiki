@@ -46,7 +46,7 @@ Some occupations imply but do not confirm affiliation (e.g., kalam philosopher),
 
 # **Affiliation Description and Commentary**
 * _Affiliation Description:_ Use this column to explain the specific details that indicate religious affiliation. Repeat the main content of the biographical entry if it directly relates to affiliation.
-* _Affiliation Comment: _Provide any additional context, uncertainties, or challenges related to the affiliation. If referencing a translator's note, rephrase the content in your own words without quoting.
+* _Affiliation Comment:_ Provide any additional context, uncertainties, or challenges related to the affiliation. If referencing a translator's note, rephrase the content in your own words without quoting.
 
 
 # **Sources**
